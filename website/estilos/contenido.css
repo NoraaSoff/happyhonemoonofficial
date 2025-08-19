@@ -1,0 +1,42 @@
+@charset "utf-8";
+
+#huntrix #contenido {
+      background-color: #000000;
+      width: auto;
+      height: auto;
+      display: inline-block;
+      align-items: center;
+
+}
+
+#titulodesubpaginas {
+    color: #e8ef1d;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 34px;
+    text-align: center;
+    padding: 25px 100px;
+}
+
+#contenido img {
+  width: auto;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 573px;
+}
+
+#contenido p{
+    text-align: justify;
+    padding: 15px 35px;
+}
+
+#video-style{
+    margin: 0 auto;
+    display: block;
+}
+iframe{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
